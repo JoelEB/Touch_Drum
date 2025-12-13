@@ -114,7 +114,7 @@ void setup()
   
   changeScale();//start off at middle C
 
-  //Initilize Volaume
+  //Initilize Volume
   vol = (float)analogRead(volKnob) / 1280.0;
   //Initialize Decay Knob
   dcVal = map(analogRead(decayKnob), 0, 1023, 2, 1000);

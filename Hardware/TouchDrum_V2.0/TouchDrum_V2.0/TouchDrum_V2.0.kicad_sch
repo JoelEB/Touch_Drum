@@ -1,0 +1,148 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "507437d4-5f8c-4470-95da-a1b4253399df")
+	(paper "A3")
+	(title_block
+		(title "Touch Drum")
+		(date "2025-05-25")
+		(rev "V2.0")
+		(company "TouchDrums.com")
+		(comment 1 "Joel Bartlett")
+		(comment 2 "Designed By:")
+	)
+	(lib_symbols)
+	(sheet
+		(at 101.6 153.67)
+		(size 59.69 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "234bfdb0-ac45-4bd3-8d82-674872c3653f")
+		(property "Sheetname" "PowerManagement"
+			(at 101.6 152.9584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 101.6 179.6546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TouchDrum_V2.0"
+				(path "/507437d4-5f8c-4470-95da-a1b4253399df"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 114.3)
+		(size 59.69 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4cc1f634-a23e-47ec-804e-adea3c8dc41f")
+		(property "Sheetname" "Audio"
+			(at 173.99 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 173.99 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TouchDrum_V2.0"
+				(path "/507437d4-5f8c-4470-95da-a1b4253399df"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 114.3)
+		(size 59.69 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "98acd63d-4965-4fa6-a0bd-ae30422658eb")
+		(property "Sheetname" "Teensy3.2"
+			(at 101.6 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "teensy.kicad_sch"
+			(at 101.6 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TouchDrum_V2.0"
+				(path "/507437d4-5f8c-4470-95da-a1b4253399df"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

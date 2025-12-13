@@ -1,4 +1,5 @@
 /******************************************************************************
+
   Digital Handpan Code for Teesny 
   Joel Bartlett @ SparkFun Electronics
   Original Creation Date: October 16, 2016
@@ -23,20 +24,20 @@
   Distributed as-is; no warranty is given.
 *******************************************************************************/
 //These libraries are included by the Teensy Audio System Design Tool 
-#include <Audio2.h>
+#include <Teensy_Audio_Alt.h>
 #include <SPI.h>
-#include "i2c_t3.h"
+#include <Wire.h>
 #include <TeensyView.h>
 #include <SerialFlash.h>
 #include <Bounce.h>
-#include <MAX17043GU_AltI2C.h>
+//#include <MAX17043GU_AltI2C.h>
 #include "note_frequency.h"
 #include "TeensyAudioDesignTool.h"
 
 //Change this to 1 for serial.print data
 #define serialDebug 0
 
-#define MAX17043_ADDRESS 0x36
+//#define MAX17043_ADDRESS 0x36
 
 //////////ARRAYS////////////////
 
@@ -67,7 +68,7 @@ int midiNote[8]; //holds curren scale's MIDI values
 TeensyView oled(PIN_RESET, PIN_DC, PIN_CS, PIN_SCK, PIN_MOSI);
 
 //Instantiate FuelGauge object
-MAX17043GU battery;
+//MAX17043GU battery;
 
 ///////////////Potentieometrs
 #define volKnob A13 //grey wire 
@@ -85,9 +86,9 @@ float vol = 0;
 int dcVal = 0;//value to control the decay of each note 
 int padNumber = 0;//debug for printing pad values to OLED
 
-float voltage;
-float percentage;
-int battCounter = 0;
+//float voltage;
+//float percentage;
+//int battCounter = 0;
 
 bool OLEDdebug = 0; 
 //////////////////CAP TOUCH BUTTONS/////////////
@@ -128,9 +129,9 @@ void setup()
   }
 
   // Start I2C
-  Wire1.begin();
-  delay(100);
-  battery.restart();
+  //Wire1.begin();
+  //delay(100);
+  //battery.restart();
 
   //initialize foot pedal buttons
   pinMode(5, INPUT_PULLUP);
@@ -215,12 +216,12 @@ void loop()
 
   //footButtonCheck();
 
-  battCounter++;
-  if(battCounter == 10000);//don't check battery all the time, slows opperation
-  {
-    getBattery();
-    battCounter = 0;
-  }
+  // battCounter++;
+  // if(battCounter == 10000);//don't check battery all the time, slows opperation
+  // {
+  //   getBattery();
+  //   battCounter = 0;
+  // }
 
   oledPrint();//print to TeensyView
 
@@ -257,12 +258,12 @@ void dcValCheck()
   }
 }
 /////////////////////////////////////////////////////
-void getBattery()
-{
-  // Get the values
-  voltage = battery.voltageLevel();
-  percentage = battery.fuelLevel();  
-}
+// void getBattery()
+// {
+//   // Get the values
+//   voltage = battery.voltageLevel();
+//   percentage = battery.fuelLevel();  
+// }
 /////////////////////////////////////////////////////
 void oledPrint()
 {
@@ -344,13 +345,13 @@ void oledPrint()
   }
   
   
-  oled.setCursor(0, 24);
-  oled.print("Batt = ");  
-  oled.print(percentage);
-  oled.print("% ");
-  oled.print(voltage);
-  oled.print("V");
-  oled.display();
+  // oled.setCursor(0, 24);
+  // oled.print("Batt = ");  
+  // oled.print(percentage);
+  // oled.print("% ");
+  // oled.print(voltage);
+  // oled.print("V");
+  // oled.display();
   
  oled.display();
   delay(10);
